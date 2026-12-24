@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Бронирование в Mirage Village, Хургада | MIRAGE STAYS</title>
+<meta name="description" content="Выберите тип жилья и даты, узнайте полную стоимость и отправьте заявку.">
+<meta name="theme-color" content="#0b2e4a">
+<link rel="canonical" href="https://mirage.mosastore.online/ru/booking/">
+<link rel="alternate" hreflang="ar" href="https://mirage.mosastore.online/booking/">
+<link rel="alternate" hreflang="en" href="https://mirage.mosastore.online/en/booking/">
+<link rel="alternate" hreflang="ru" href="https://mirage.mosastore.online/ru/booking/">
+<link rel="alternate" hreflang="x-default" href="https://mirage.mosastore.online/booking/">
+<meta property="og:type" content="website"><meta property="og:site_name" content="MIRAGE STAYS"><meta property="og:title" content="Бронирование в Mirage Village, Хургада | MIRAGE STAYS"><meta property="og:description" content="Выберите тип жилья и даты, узнайте полную стоимость и отправьте заявку."><meta property="og:url" content="https://mirage.mosastore.online/ru/booking/"><meta property="og:image" content="https://mirage.mosastore.online/assets/img/share.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="../../assets/img/touch.png">
+<link rel="preload" href="../../assets/fonts/el-messiri-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../../assets/fonts/golos-text-cyrillic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../assets/css/app.css?v=321dc398">
+
+</head>
+<body class="p-booking">
+<a class="skip" href="#main">Перейти к содержанию</a>
+<p class="demo" id="demo" hidden>Предварительная версия: цены и количество номеров не окончательные.</p>
+<header class="top"><div class="wrap">
+  <a class="logo" href="../../ru/"><img src="../../assets/img/mark.svg" alt="" width="40" height="40"><span dir="ltr">MIRAGE STAYS<small>HURGHADA</small></span></a>
+  <button type="button" class="round menu" id="menu" aria-expanded="false" aria-controls="nav" aria-label="Меню"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  <div class="nav" id="nav"><nav><a href="../../ru/">Главная</a><a href="../../ru/about/">О Mirage</a><a href="../../ru/accommodation/">Проживание</a><a href="../../ru/status/" class="nav-status"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H6a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-2M9 3h6v3H9zM9 14l2 2 4-4"/></svg>Моя заявка</a><a href="../../ru/contact/">Контакты</a></nav><div class="langs" role="group" aria-label="Язык"><a href="../../booking/" lang="ar" hreflang="ar" data-lang="ar">العربية</a><a href="../../en/booking/" lang="en" hreflang="en" data-lang="en">English</a><a href="../../ru/booking/" lang="ru" hreflang="ru" data-lang="ru" aria-current="true">Русский</a></div></div>
+  <a class="btn btn-book" href="../../ru/booking/">Забронировать</a>
+</div></header>
+<a class="track" href="../../ru/status/"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H6a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-2M9 3h6v3H9zM9 14l2 2 4-4"/></svg><span>Уже отправили заявку? Проверьте статус</span><svg class="i flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></a>
+<p class="closed" id="closed" hidden>Сейчас мы не принимаем заявки на бронирование. Загляните позже.</p>
+<main id="main">
+<div class="wrap page booking">
+  <h1>Забронировать отдых</h1>
+  <noscript><p class="alert">Для бронирования включите JavaScript в браузере.</p></noscript>
+  <div id="success" class="success" hidden tabindex="-1"></div>
+  <form id="form" novalidate>
+    <div class="flow">
+      <fieldset class="step" id="s1"><legend>Тип жилья</legend>
+        <div class="choices"><label class="choice"><input type="radio" name="type" value="Studio"><span><b>Студия</b><span>Просторная комната с собственной ванной и кухней.</span><p class="price" data-price="Studio"><span class="amount">…</span> <span class="per">за ночь</span></p></span></label><label class="choice"><input type="radio" name="type" value="Chalet"><span><b>Шале</b><span>Отдельная спальня, гостиная, ванная и кухня.</span><p class="price" data-price="Chalet"><span class="amount">…</span> <span class="per">за ночь</span></p></span></label></div>
+      </fieldset>
+      <section class="step" id="s2" aria-labelledby="t2"><h2 id="t2">Даты заезда и выезда</h2>
+        <p id="hint" class="hint" role="status"></p>
+        <div class="cal-head"><button type="button" id="prev" class="round" aria-label="Предыдущий месяц"><svg class="i flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button type="button" id="next" class="round" aria-label="Следующий месяц"><svg class="i flip" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+        <div id="cal" class="cal"></div>
+        <div class="legend"><span class="k free">Свободно</span><span class="k full">Занято</span><span class="k sel">Ваш выбор</span><button type="button" id="clear" class="linkish" hidden>Сбросить даты</button></div>
+      </section>
+      <section class="step" id="s4" aria-labelledby="t4" hidden><h2 id="t4">Ваши данные</h2>
+        <div class="field"><label for="name">Имя и фамилия</label><input id="name" name="name" autocomplete="name" maxlength="80" required><p class="err" id="e-name"></p></div>
+        <div class="field"><label for="phone">Мобильный телефон</label><input id="phone" name="phone" type="tel" inputmode="tel" dir="ltr" autocomplete="tel" maxlength="25" required aria-describedby="ph"><p class="help" id="ph">Начните с кода страны, например +7</p><p class="err" id="e-phone"></p></div>
+        <label class="check"><input type="checkbox" id="same" checked> WhatsApp на этом же номере</label>
+        <div class="field" id="waBox" hidden><label for="whatsapp">Номер WhatsApp</label><input id="whatsapp" name="whatsapp" type="tel" inputmode="tel" dir="ltr" maxlength="25"><p class="err" id="e-whatsapp"></p></div>
+        <div class="pair"><div class="stepper"><span id="l-adults">Взрослые</span><div role="group" aria-labelledby="l-adults"><button type="button" class="round" data-step="adults" data-by="-1" aria-label="Меньше">−</button><output id="adults">2</output><button type="button" class="round" data-step="adults" data-by="1" aria-label="Больше">+</button></div></div><div class="stepper"><span id="l-children">Дети</span><div role="group" aria-labelledby="l-children"><button type="button" class="round" data-step="children" data-by="-1" aria-label="Меньше">−</button><output id="children">0</output><button type="button" class="round" data-step="children" data-by="1" aria-label="Больше">+</button></div></div></div>
+        <p class="help" id="cap"></p><p class="err" id="e-guests"></p>
+        <div class="field"><label for="notes">Особые пожелания (необязательно)</label><textarea id="notes" name="notes" rows="3" maxlength="600"></textarea></div>
+        <div class="hp" aria-hidden="true"><label>Website <input name="website" id="website" tabindex="-1" autocomplete="off"></label></div>
+        <p class="consent">Отправляя заявку, вы принимаете <a href="../../ru/terms/" target="_blank">Условия бронирования</a> и <a href="../../ru/privacy/" target="_blank">Политика конфиденциальности</a>.</p>
+        <p id="formMsg" class="alert" role="alert" hidden></p>
+        <button class="btn btn-sun wide" id="submit">Отправить заявку</button>
+      </section>
+    </div>
+    <aside class="sum" id="sum" aria-label="Стоимость" hidden></aside>
+  </form>
+  <div class="bar" id="bar" hidden><div id="barText"></div><button type="button" class="btn btn-sun" id="cont">Продолжить</button></div>
+</div>
+</main>
+<footer><div class="wrap">
+  <div><a class="logo" href="../../ru/"><img src="../../assets/img/mark.svg" alt="" width="40" height="40"><span dir="ltr">MIRAGE STAYS<small>HURGHADA</small></span></a><p>Ваш отдых — по-вашему.</p></div>
+  <nav><a href="../../ru/">Главная</a><a href="../../ru/about/">О Mirage</a><a href="../../ru/accommodation/">Проживание</a><a href="../../ru/status/" class="nav-status"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 4H6a1 1 0 0 0-1 1v15a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V5a1 1 0 0 0-1-1h-2M9 3h6v3H9zM9 14l2 2 4-4"/></svg>Моя заявка</a><a href="../../ru/contact/">Контакты</a><a href="../../ru/privacy/">Политика конфиденциальности</a><a href="../../ru/terms/">Условия бронирования</a><a href="../../ru/about/#credits">Авторы фотографий</a></nav>
+  <div class="foot-contact"><p>Mirage Village, Хургада, Красное море, Египет</p><a data-wa hidden>Написать в WhatsApp</a><a data-phone hidden dir="ltr"></a><a data-link="Facebook_URL" hidden>Facebook</a><a data-link="Instagram_URL" hidden>Instagram</a></div>
+  <p class="copy">© 2026 MIRAGE STAYS. Все права защищены</p>
+</div></footer>
+<script>window.MS={"lang":"ru","base":"../../","page":"booking","locale":"ru-RU","weekStart":1,"types":{"Studio":"Студия","Chalet":"Шале"},"urls":{"status":"../../ru/status/","booking":"../../ru/booking/"},"common":{"priceSoon":"Цена появится скоро","upTo":"До {n} гостей"},"t":{"st":{"loading":"Ищем вашу заявку…","Pending":"На рассмотрении","Confirmed":"Подтверждена","Rejected":"Отклонена","Cancelled":"Отменена","expired":"Срок истёк","PendingText":"Мы получили заявку, но она пока не подтверждена. Мы свяжемся с вами.","ConfirmedText":"Бронь подтверждена. До встречи в Хургаде!","RejectedText":"Мы не смогли принять эту заявку. Выберите другие даты или напишите нам.","CancelledText":"Заявка отменена. Если вы не знаете причину, напишите нам.","expiredText":"Срок удержания номера истёк до подтверждения, и заявка отменена автоматически. Вы можете отправить новую.","until":"Держим номер до","refresh":"Обновить статус","another":"Проверить другую заявку","link":"Проверить статус заявки","wa":"Здравствуйте, у меня вопрос по заявке {id}","err":{"ref":"Введите номер заявки, например MS-ABC234","NOT_FOUND":"Заявка с такими данными не найдена. Проверьте номер заявки и телефон.","TOO_MANY":"Слишком много неверных попыток. Попробуйте через 15 минут или напишите нам.","network":"Не удалось показать статус. Проверьте соединение и попробуйте ещё раз."}},"loading":"Загружаем свободные даты…","loadError":"Не удалось загрузить даты. Проверьте соединение и попробуйте ещё раз.","retry":"Попробовать ещё раз","pickType":"Выберите тип жилья, чтобы увидеть даты.","pickIn":"Выберите день заезда.","pickOut":"Выберите день выезда.","restart":"В этом периоде есть занятые дни, поэтому мы начали заново с {date}.","minStay":"Минимальный срок: {nights}.","allFull":"В этом месяце свободных дней нет. Посмотрите следующий.","checkIn":"Заезд","checkOut":"Выезд","nightsLabel":"Ночей","daily":"Цена за ночь","total":"Итого","nights":{"one":"{n} ночь","few":"{n} ночи","many":"{n} ночей","other":"{n} ночи"},"left":{"one":"На эти даты свободен {n} номер","few":"На эти даты свободны {n} номера","many":"На эти даты свободны {n} номеров","other":"На эти даты свободны {n} номера"},"currency":"EGP","maxGuests":"На эти даты — до {n} гостей, включая детей.","dayFree":"свободно","dayFull":"занято","dayNa":"нельзя выбрать","sending":"Отправляем заявку…","retrying":"Слабое соединение, пробуем ещё раз…","err":{"name":"Укажите имя и фамилию (не менее 3 букв).","phone":"Проверьте номер телефона. Пример: +79161234567","whatsapp":"Проверьте номер WhatsApp. Пример: +79161234567","guests":"Гостей больше, чем вмещают свободные номера.","dates":"Сначала выберите даты заезда и выезда.","NOT_AVAILABLE":"Эти даты недоступны. Выберите другие.","TOO_MANY_GUESTS":"Гостей больше, чем вмещают свободные на эти даты номера (максимум {max}).","PRICE_CHANGED":"Цена изменилась: теперь итого {total}. Проверьте и отправьте заявку ещё раз.","NO_PRICE":"На эти даты цена не указана. Выберите другие или свяжитесь с нами.","MIN_STAY":"Минимальный срок: {nights}.","MAX_STAY":"Максимальный срок в одной заявке: {nights}.","PAST_DATE":"Дата заезда уже прошла. Выберите другую.","TOO_FAR":"Бронирование на эти даты ещё не открыто.","INVALID_DATES":"Проверьте даты заезда и выезда.","INVALID_FIELDS":"Проверьте выделенные поля.","DUPLICATE":"У вас уже есть заявка на эти даты. Отправлять её снова не нужно.","PHONE_LIMIT":"По этому номеру уже рассматривается несколько заявок. Дождитесь ответа или свяжитесь с нами.","SITE_LIMIT":"Сейчас очень много заявок. Попробуйте через час или свяжитесь с нами.","TOO_FAST":"Подождите несколько секунд и отправьте заявку.","BUSY":"Система занята. Попробуйте через минуту.","CLOSED":"Сейчас мы не принимаем заявки на бронирование.","network":"Не удалось убедиться, что заявка дошла. Ваши данные сохранены: нажмите «Отправить» ещё раз, повторной заявки не будет."},"okTitle":"Мы получили вашу заявку","okText":"Заявка на рассмотрении и пока не подтверждена. Мы свяжемся с вами.","okHold":"Мы держим для вас номер {n} ч.","ref":"Номер заявки","copy":"Скопировать номер","copied":"Скопировано","statusPending":"На рассмотрении","status":"Статус","again":"Новая заявка","sendWa":"Отправить номер заявки в WhatsApp","waHello":"Здравствуйте! У меня вопрос о проживании в Mirage Hurghada.","waBooking":"Здравствуйте! Я отправил(а) заявку {id}\n{type}: {in} — {out} ({nights})\nИтого: {total}"}};</script>
+<script src="../../assets/js/config.js?v=321dc398"></script>
+<script src="../../assets/js/app.js?v=321dc398"></script>
+<script src="../../assets/js/phone.js?v=321dc398"></script>
+<script src="../../assets/js/booking.js?v=321dc398"></script>
+</body>
+</html>
